@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_bookmarks_title">Saved</string>
+    <string name="feature_bookmarks_empty_title">No saved articles</string>
+    <string name="feature_bookmarks_empty_body">Tap the bookmark on any article to keep it here. Saved articles open even without internet.</string>
+</resources>

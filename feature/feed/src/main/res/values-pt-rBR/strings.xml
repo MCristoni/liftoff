@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_feed_title">Últimas</string>
+    <string name="feature_feed_refresh_failed">Não deu para atualizar. Mostrando as notícias salvas.</string>
+    <string name="feature_feed_error_title">Sem conexão</string>
+    <string name="feature_feed_error_body">As notícias aparecem aqui quando a internet voltar.</string>
+    <string name="feature_feed_retry">Tentar de novo</string>
+    <string name="feature_feed_empty_title">Nada por aqui ainda</string>
+    <string name="feature_feed_empty_body">Puxe para baixo para buscar notícias novas.</string>
+    <string name="feature_feed_load_more_failed">Não deu para carregar mais. Toque para tentar de novo.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_designsystem_add_bookmark">Salvar</string>
+    <string name="core_designsystem_remove_bookmark">Remover dos salvos</string>
+    <string name="core_designsystem_back">Voltar</string>
+</resources>

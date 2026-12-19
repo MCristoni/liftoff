@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_article_share">Compartilhar</string>
+    <string name="feature_article_by">Por %1$s</string>
+    <string name="feature_article_read_on">Ler em %1$s</string>
+    <string name="feature_article_not_found_title">Notícia indisponível</string>
+    <string name="feature_article_not_found_body">Ela pode ter saído do feed.</string>
+    <string name="feature_article_no_browser">Nenhum navegador encontrado para abrir o link</string>
+</resources>

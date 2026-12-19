@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_article_share">Share</string>
+    <string name="feature_article_by">By %1$s</string>
+    <string name="feature_article_read_on">Read on %1$s</string>
+    <string name="feature_article_not_found_title">Article not available</string>
+    <string name="feature_article_not_found_body">It may have been removed from the feed.</string>
+    <string name="feature_article_no_browser">No browser found to open this link</string>
+</resources>

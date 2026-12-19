@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- stars -->
+    <path android:fillColor="#5C6B91" android:pathData="M30,34a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0z" />
+    <path android:fillColor="#5C6B91" android:pathData="M76,40a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0z" />
+    <path android:fillColor="#5C6B91" android:pathData="M72,76a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0z" />
+    <!-- flame -->
+    <path android:fillColor="#FFB37A" android:pathData="M48,72L54,87L60,72Z" />
+    <!-- fins -->
+    <path android:fillColor="#8FB4FF" android:pathData="M44,58L35,74L44,72Z" />
+    <path android:fillColor="#8FB4FF" android:pathData="M64,58L73,74L64,72Z" />
+    <!-- body -->
+    <path android:fillColor="#E7ECF7" android:pathData="M54,24C62,32 64,45 64,58L64,72L44,72L44,58C44,45 46,32 54,24Z" />
+    <!-- window -->
+    <path android:fillColor="#1D4FB8" android:pathData="M49,47a5,5 0 1,0 10,0a5,5 0 1,0 -10,0z" />
+</vector>

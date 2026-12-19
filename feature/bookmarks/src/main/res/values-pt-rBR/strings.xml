@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_bookmarks_title">Salvos</string>
+    <string name="feature_bookmarks_empty_title">Nenhuma notícia salva</string>
+    <string name="feature_bookmarks_empty_body">Toque no marcador de qualquer notícia para guardar aqui. As salvas abrem mesmo sem internet.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Liftoff</string>
+    <string name="nav_latest">Latest</string>
+    <string name="nav_saved">Saved</string>
+</resources>

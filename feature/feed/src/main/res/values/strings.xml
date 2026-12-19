@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_feed_title">Latest</string>
+    <string name="feature_feed_refresh_failed">Couldn\'t refresh. Showing saved articles.</string>
+    <string name="feature_feed_error_title">No connection</string>
+    <string name="feature_feed_error_body">The news will show up here once you\'re back online.</string>
+    <string name="feature_feed_retry">Try again</string>
+    <string name="feature_feed_empty_title">Nothing here yet</string>
+    <string name="feature_feed_empty_body">Pull down to check for new articles.</string>
+    <string name="feature_feed_load_more_failed">Couldn\'t load more. Tap to retry.</string>
+</resources>

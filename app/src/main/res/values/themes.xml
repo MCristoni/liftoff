@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only used before Compose draws the first frame -->
+    <style name="Theme.Liftoff" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/launch_background</item>
+    </style>
+    <color name="launch_background">#0B1020</color>
+    <color name="ic_launcher_background">#0B1020</color>
+</resources>

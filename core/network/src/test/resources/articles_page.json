@@ -1,0 +1,35 @@
+{
+  "count": 37306,
+  "next": "https://api.spaceflightnewsapi.net/v4/articles/?limit=2&offset=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 41505,
+      "title": "Crew capsule completes uncrewed docking test",
+      "authors": [{ "name": "Jane Doe", "socials": null }, { "name": "John Roe", "socials": null }],
+      "url": "https://example.com/articles/41505",
+      "image_url": "https://example.com/images/41505.jpg",
+      "news_site": "Example Space",
+      "summary": "The capsule docked on its first attempt.",
+      "published_at": "2026-12-18T19:22:10Z",
+      "updated_at": "2026-12-18T19:30:27.258356Z",
+      "featured": false,
+      "launches": [],
+      "events": []
+    },
+    {
+      "id": 41504,
+      "title": "Small launcher reaches orbit on second flight",
+      "authors": [],
+      "url": "https://example.com/articles/41504",
+      "image_url": null,
+      "news_site": "Orbital Wire",
+      "summary": "",
+      "published_at": "2026-12-18T17:02:00Z",
+      "updated_at": "2026-12-18T17:10:00Z",
+      "featured": true,
+      "launches": [{ "launch_id": "abc", "provider": "Launch Library 2" }],
+      "events": []
+    }
+  ]
+}

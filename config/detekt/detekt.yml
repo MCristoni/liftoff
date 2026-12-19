@@ -1,0 +1,36 @@
+# Only the deviations from detekt's default config live here.
+
+naming:
+  FunctionNaming:
+    # Composables are PascalCase by convention
+    ignoreAnnotated: ['Composable']
+  MatchingDeclarationName:
+    # FeedNavigation.kt holds the route plus its NavGraphBuilder/NavController extensions
+    excludes: ['**/navigation/**']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9_]*'
+
+complexity:
+  LongParameterList:
+    # Composables take state + callbacks + modifier; that's by design
+    ignoreAnnotated: ['Composable']
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    excludes: ['**/test/**']
+
+style:
+  MagicNumber:
+    excludes: ['**/test/**', '**/*.gradle.kts', '**/theme/**', '**/core/testing/**']
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+  UnusedPrivateMember:
+    ignoreAnnotated: ['Preview', 'PreviewLightDark']
+  WildcardImport:
+    active: true
+  MaxLineLength:
+    maxLineLength: 140
+
+exceptions:
+  TooGenericExceptionCaught:
+    excludes: ['**/test/**']

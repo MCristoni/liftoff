@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_designsystem_add_bookmark">Bookmark</string>
+    <string name="core_designsystem_remove_bookmark">Remove bookmark</string>
+    <string name="core_designsystem_back">Back</string>
+</resources>
